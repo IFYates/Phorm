@@ -66,6 +66,20 @@ public class ExtensionsTests
         Assert.AreEqual(MyEnum.Pass, res);
     }
 
+    [TestMethod]
+    public void ChangeType__Guid()
+    {
+        // Arrange
+        var guid = Guid.NewGuid();
+
+        // Act
+        var str = guid.ChangeType(typeof(string));
+        var res = str.ChangeType(typeof(Guid));
+
+        // Assert
+        Assert.AreEqual(guid, res);
+    }
+
     #endregion ChangeType
 
     #region GetBytes

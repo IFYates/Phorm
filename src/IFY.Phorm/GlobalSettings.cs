@@ -27,7 +27,7 @@ public static class GlobalSettings
     public static bool ExceptionsAsConsoleMessage { get; set; }
 
     /// <summary>
-    /// The global <see cref="System.Text.Json."/> to use when dealing with JSON.
+    /// The global <see cref="System.Text.Json.JsonSerializerOptions"/> to use when dealing with JSON.
     /// If null, uses library defaults.
     /// </summary>
     public static System.Text.Json.JsonSerializerOptions? JsonSerializerOptions { get; set; }

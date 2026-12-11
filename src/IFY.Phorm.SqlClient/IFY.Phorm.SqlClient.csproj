@@ -21,7 +21,7 @@
         <PackageProjectUrl>https://github.com/IFYates/Phorm</PackageProjectUrl>
         <RepositoryUrl>https://github.com/IFYates/Phorm</RepositoryUrl>
         <RepositoryType>GitHub</RepositoryType>
-		<Version>3.0.1.0</Version>
+		<Version>3.0.2.0</Version>
         <PackageReleaseNotes>$([System.IO.File]::ReadAllText("$(MSBuildProjectDirectory)/../RELEASE_NOTES.txt"))</PackageReleaseNotes>
         <Copyright>(c) IFYates</Copyright>
         <Description>SqlClient implementation of the Procedure-heavy object-relational mapping framework.</Description>
@@ -47,8 +47,10 @@
     </Target>
 
     <ItemGroup>
+        <PackageReference Include="Microsoft.Bcl.Cryptography" />
         <PackageReference Include="Microsoft.Data.SqlClient" />
         <PackageReference Include="Microsoft.SourceLink.GitHub" PrivateAssets="All" />
+        <PackageReference Include="System.Security.Cryptography.Pkcs" />
     </ItemGroup>
 
     <ItemGroup>

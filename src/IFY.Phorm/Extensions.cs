@@ -21,9 +21,19 @@ internal static class Extensions
         {
             return null;
         }
+        
         if (conversionType.IsInstanceOfType(value))
         {
             return value;
+        }
+        if (conversionType == typeof(Guid))
+        {
+            return Guid.Parse(value.ToString()!);
+        }
+
+        if (value is Guid guid)
+        {
+            value = guid.ToString();
         }
 
 #if NET6_0_OR_GREATER
